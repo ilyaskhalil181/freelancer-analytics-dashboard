@@ -1,0 +1,157 @@
+:root {
+    --bg-dark: #090d16;
+    --card-bg: #111827;
+    --accent-blue: #3b82f6;
+    --text-white: #f9fafb;
+    --text-gray: #9ca3af;
+    --upwork-green: #14a800;
+    --fiverr-green: #1dbf73;
+    --linkedin-blue: #0a66c2;
+    --border-color: rgba(255, 255, 255, 0.05);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color:  #ebbf58; 
+    color: var(--text-white);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 700px;
+}
+
+.dashboard-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.brand-title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 24px;
+}
+
+.accent {
+    color: white;
+}
+
+.stats-grid {
+    background: rgba(255,255,255,0.02);
+    border: 1px solid var(--border-color);
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+}
+
+.stat-label {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--text-gray);
+    margin-bottom: 4px;
+}
+
+.stat-value {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.input-row {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+input, select, .btn-add {
+    background: #1f2937;
+    border: 1px solid var(--border-color);
+    color: var(--text-white);
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    outline: none;
+}
+
+input[type="text"] { flex-grow: 2; }
+input[type="number"] { flex-grow: 1; min-width: 100px; }
+
+.btn-add {
+    background: var(--accent-blue);
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: opacity 0.2s;
+}
+
+.btn-add:hover { opacity: 0.9; }
+
+.contract-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contract-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255,255,255,0.01);
+    border: 1px solid var(--border-color);
+    padding: 16px;
+    border-radius: 8px;
+}
+
+.contract-details {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.platform-badge {
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.platform-badge.upwork { background: rgba(20, 168, 0, 0.15); color: var(--upwork-green); }
+.platform-badge.fiverr { background: rgba(29, 191, 115, 0.15); color: var(--fiverr-green); }
+.platform-badge.linkedin { background: rgba(10, 102, 194, 0.15); color: var(--linkedin-blue); }
+
+.project-cost {
+    font-weight: 700;
+    margin-right: 12px;
+}
+
+.btn-delete {
+    background: transparent;
+    border: none;
+    color: #ef4444;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 0.85rem;
+}
+
+.empty-state {
+    text-align: center;
+    color: var(--text-gray);
+    padding: 24px;
+    font-size: 0.9rem;
+}
